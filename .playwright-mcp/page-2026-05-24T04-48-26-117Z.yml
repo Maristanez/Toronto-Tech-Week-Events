@@ -1,0 +1,597 @@
+- generic [ref=e4]:
+  - navigation [ref=e6]:
+    - link "Luma Home" [ref=e7] [cursor=pointer]:
+      - /url: /
+      - img [ref=e9]
+    - generic [ref=e12]:
+      - link "Discover Events" [ref=e15] [cursor=pointer]:
+        - /url: /discover
+      - link "Sign In" [ref=e17] [cursor=pointer]:
+        - /url: /signin?next=%2Ftorontotechweek
+        - generic [ref=e18]: Sign In
+  - generic [ref=e21]:
+    - generic [ref=e24]:
+      - img "Cover Image for Calendar" [ref=e30]
+      - generic [ref=e31]:
+        - link [ref=e33] [cursor=pointer]:
+          - /url: /torontotechweek?k=c
+        - button "Subscribe" [ref=e37] [cursor=pointer]:
+          - generic [ref=e38]: Subscribe
+      - generic [ref=e40]:
+        - link "Toronto Tech Week" [ref=e42] [cursor=pointer]:
+          - /url: /torontotechweek?k=c
+          - heading "Toronto Tech Week" [level=1] [ref=e43]
+        - generic [ref=e52]: A weeklong, citywide collection of events to connect and celebrate the builders. Returning May 25-29, 2026
+        - generic [ref=e53]:
+          - link [ref=e55] [cursor=pointer]:
+            - /url: https://instagram.com/torontotechweek
+            - img [ref=e56]
+          - link [ref=e61] [cursor=pointer]:
+            - /url: https://x.com/TOtechweek
+            - img [ref=e62]
+          - link [ref=e65] [cursor=pointer]:
+            - /url: https://linkedin.com/in/torontotechweek
+            - img [ref=e66]
+          - link [ref=e69] [cursor=pointer]:
+            - /url: https://www.torontotechweek.com/?utm_source=luma
+            - img [ref=e70]
+      - separator [ref=e72]
+    - generic [ref=e74]:
+      - generic [ref=e77]:
+        - generic [ref=e78]:
+          - button "Submit Event" [ref=e79] [cursor=pointer]:
+            - img [ref=e80]
+            - generic [ref=e82]: Submit Event
+          - button "Add iCal Subscription" [ref=e83] [cursor=pointer]:
+            - img [ref=e84]
+        - generic [ref=e86]:
+          - generic [ref=e88]:
+            - generic [ref=e89]:
+              - generic [ref=e91]: May
+              - generic [ref=e92]:
+                - img [ref=e94] [cursor=pointer]
+                - img [ref=e98] [cursor=pointer]
+            - generic [ref=e100]:
+              - generic [ref=e101]: •
+              - generic [ref=e102]: •
+              - generic [ref=e103]: •
+              - generic [ref=e104]: •
+              - generic [ref=e105]: •
+              - generic [ref=e106]: •
+              - generic [ref=e107]: •
+            - generic [ref=e108]:
+              - generic [ref=e188]:
+                - generic [ref=e189]:
+                  - generic [ref=e190] [cursor=pointer]: •
+                  - generic [ref=e191] [cursor=pointer]: •
+                  - generic [ref=e192] [cursor=pointer]: •
+                  - generic [ref=e193] [cursor=pointer]: •
+                  - generic [ref=e194] [cursor=pointer]: •
+                  - generic [ref=e195] [cursor=pointer]: •
+                  - generic [ref=e196] [cursor=pointer]: •
+                - generic [ref=e197]:
+                  - generic [ref=e198] [cursor=pointer]: •
+                  - generic [ref=e199] [cursor=pointer]: •
+                  - generic [ref=e200] [cursor=pointer]: •
+                  - generic [ref=e201] [cursor=pointer]: •
+                  - generic [ref=e202] [cursor=pointer]: •
+                  - generic [ref=e203] [cursor=pointer]: •
+                  - generic [ref=e204] [cursor=pointer]: •
+                - generic [ref=e205]:
+                  - generic [ref=e206] [cursor=pointer]: •
+                  - generic [ref=e207] [cursor=pointer]: •
+                  - generic [ref=e208] [cursor=pointer]: •
+                  - generic [ref=e209] [cursor=pointer]: •
+                  - generic [ref=e210] [cursor=pointer]: •
+                  - generic [ref=e211] [cursor=pointer]: •
+                  - generic [ref=e212] [cursor=pointer]: •
+                - generic [ref=e213]:
+                  - generic [ref=e214] [cursor=pointer]: •
+                  - generic [ref=e215] [cursor=pointer]: •
+                  - generic [ref=e216] [cursor=pointer]: •
+                  - generic [ref=e217] [cursor=pointer]: •
+                  - generic [ref=e218] [cursor=pointer]: •
+                  - generic [ref=e219] [cursor=pointer]: •
+                  - generic [ref=e220] [cursor=pointer]: •
+                - generic [ref=e221]:
+                  - generic [ref=e222] [cursor=pointer]: •
+                  - generic [ref=e223] [cursor=pointer]: •
+                  - generic [ref=e224] [cursor=pointer]: •
+                  - generic [ref=e225] [cursor=pointer]: •
+                  - generic [ref=e226] [cursor=pointer]: •
+                  - generic [ref=e227] [cursor=pointer]: •
+                  - generic [ref=e228] [cursor=pointer]: •
+                - generic [ref=e229]:
+                  - generic [ref=e230] [cursor=pointer]: •
+                  - generic [ref=e231] [cursor=pointer]: •
+                  - generic [ref=e232] [cursor=pointer]: •
+                  - generic [ref=e233] [cursor=pointer]: •
+                  - generic [ref=e234] [cursor=pointer]: •
+                  - generic [ref=e235] [cursor=pointer]: •
+                  - generic [ref=e236] [cursor=pointer]: •
+              - generic [ref=e238]:
+                - generic [ref=e239]:
+                  - generic [ref=e240] [cursor=pointer]: •
+                  - generic [ref=e241] [cursor=pointer]: •
+                  - generic [ref=e242] [cursor=pointer]: •
+                  - generic [ref=e243] [cursor=pointer]: •
+                  - generic [ref=e244] [cursor=pointer]: •
+                  - generic [ref=e245] [cursor=pointer]: •
+                  - generic [ref=e246] [cursor=pointer]: •
+                - generic [ref=e247]:
+                  - generic [ref=e248] [cursor=pointer]: •
+                  - generic [ref=e249] [cursor=pointer]: •
+                  - generic [ref=e250] [cursor=pointer]: •
+                  - generic [ref=e251] [cursor=pointer]: •
+                  - generic [ref=e252] [cursor=pointer]: •
+                  - generic [ref=e253] [cursor=pointer]: •
+                  - generic [ref=e254] [cursor=pointer]: •
+                - generic [ref=e255]:
+                  - generic [ref=e256] [cursor=pointer]: •
+                  - generic [ref=e257] [cursor=pointer]: •
+                  - generic [ref=e258] [cursor=pointer]: •
+                  - generic [ref=e259] [cursor=pointer]: •
+                  - generic [ref=e260] [cursor=pointer]: •
+                  - generic [ref=e261] [cursor=pointer]: •
+                  - generic [ref=e262] [cursor=pointer]: •
+                - generic [ref=e263]:
+                  - generic [ref=e264] [cursor=pointer]: •
+                  - generic [ref=e265] [cursor=pointer]: •
+                  - generic [ref=e266] [cursor=pointer]: •
+                  - generic [ref=e267] [cursor=pointer]: •
+                  - generic [ref=e268] [cursor=pointer]: •
+                  - generic [ref=e269] [cursor=pointer]: •
+                  - generic [ref=e270] [cursor=pointer]: •
+                - generic [ref=e271]:
+                  - generic [ref=e272] [cursor=pointer]: •
+                  - generic [ref=e273] [cursor=pointer]: •
+                  - generic [ref=e274] [cursor=pointer]: •
+                  - generic [ref=e275] [cursor=pointer]: •
+                  - generic [ref=e276] [cursor=pointer]: •
+                  - generic [ref=e277] [cursor=pointer]: •
+                  - generic [ref=e278] [cursor=pointer]: •
+                - generic [ref=e279]:
+                  - generic [ref=e280] [cursor=pointer]: •
+                  - generic [ref=e281] [cursor=pointer]: •
+                  - generic [ref=e282] [cursor=pointer]: •
+                  - generic [ref=e283] [cursor=pointer]: •
+                  - generic [ref=e284] [cursor=pointer]: •
+                  - generic [ref=e285] [cursor=pointer]: •
+                  - generic [ref=e286] [cursor=pointer]: •
+              - generic [ref=e288]:
+                - generic [ref=e289]:
+                  - generic [ref=e290] [cursor=pointer]: •
+                  - generic [ref=e291] [cursor=pointer]: •
+                  - generic [ref=e292] [cursor=pointer]: •
+                  - generic [ref=e293] [cursor=pointer]: •
+                  - generic [ref=e294] [cursor=pointer]: •
+                  - generic [ref=e295] [cursor=pointer]: •
+                  - generic [ref=e296] [cursor=pointer]: •
+                - generic [ref=e297]:
+                  - generic [ref=e298] [cursor=pointer]: •
+                  - generic [ref=e299] [cursor=pointer]: •
+                  - generic [ref=e300] [cursor=pointer]: •
+                  - generic [ref=e301] [cursor=pointer]: •
+                  - generic [ref=e302] [cursor=pointer]: •
+                  - generic [ref=e303] [cursor=pointer]: •
+                  - generic [ref=e304] [cursor=pointer]: •
+                - generic [ref=e305]:
+                  - generic [ref=e306] [cursor=pointer]: •
+                  - generic [ref=e307] [cursor=pointer]: •
+                  - generic [ref=e308] [cursor=pointer]: •
+                  - generic [ref=e309] [cursor=pointer]: •
+                  - generic [ref=e310] [cursor=pointer]: •
+                  - generic [ref=e311] [cursor=pointer]: •
+                  - generic [ref=e312] [cursor=pointer]: •
+                - generic [ref=e313]:
+                  - generic [ref=e314] [cursor=pointer]: •
+                  - generic [ref=e315] [cursor=pointer]: •
+                  - generic [ref=e316] [cursor=pointer]: •
+                  - generic [ref=e317] [cursor=pointer]: •
+                  - generic [ref=e318] [cursor=pointer]: •
+                  - generic [ref=e319] [cursor=pointer]: •
+                  - generic [ref=e320] [cursor=pointer]: •
+                - generic [ref=e321]:
+                  - generic [ref=e322] [cursor=pointer]: •
+                  - generic [ref=e323] [cursor=pointer]: •
+                  - generic [ref=e324] [cursor=pointer]: •
+                  - generic [ref=e325] [cursor=pointer]: •
+                  - generic [ref=e326] [cursor=pointer]: •
+                  - generic [ref=e327] [cursor=pointer]: •
+                  - generic [ref=e328] [cursor=pointer]: •
+                - generic [ref=e329]:
+                  - generic [ref=e330] [cursor=pointer]: •
+                  - generic [ref=e331] [cursor=pointer]: •
+                  - generic [ref=e332] [cursor=pointer]: •
+                  - generic [ref=e333] [cursor=pointer]: •
+                  - generic [ref=e334] [cursor=pointer]: •
+                  - generic [ref=e335] [cursor=pointer]: •
+                  - generic [ref=e336] [cursor=pointer]: •
+          - generic [ref=e373]:
+            - generic [ref=e379]:
+              - button "Upcoming" [ref=e380] [cursor=pointer]:
+                - generic [ref=e381]: Upcoming
+              - button "Past" [ref=e382] [cursor=pointer]:
+                - generic [ref=e383]: Past
+            - button "Close" [ref=e386] [cursor=pointer]:
+              - img [ref=e387]
+      - generic [ref=e389]:
+        - generic [ref=e390]:
+          - heading "Events" [level=2] [ref=e391]
+          - generic [ref=e392]:
+            - generic [ref=e395]:
+              - button [ref=e396] [cursor=pointer]:
+                - img [ref=e398]
+              - button [ref=e400] [cursor=pointer]:
+                - img [ref=e402]
+            - button "Search" [ref=e404] [cursor=pointer]:
+              - img [ref=e405]
+        - generic [ref=e409] [cursor=pointer]:
+          - generic [ref=e410]:
+            - generic [ref=e411]: You have 0 events pending approval by the calendar admin.
+            - generic [ref=e412]: They will show up on the schedule once approved
+          - img [ref=e414]
+        - generic [ref=e418]:
+          - generic [ref=e435]:
+            - button "TechTO Hackathon Cover Image for TechTO Hackathon TechTO Hackathon By TechTO, Nael El Shawwa, Rootly & Toronto Tech Week Old Toronto Sold Out" [ref=e437] [cursor=pointer]:
+              - link "TechTO Hackathon" [ref=e438]:
+                - /url: /techto-hackaton-may-2026
+              - generic [ref=e439]:
+                - generic [ref=e440]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Cover Image for TechTO Hackathon"
+                  - generic [ref=e441]:
+                    - heading "TechTO Hackathon" [level=3] [ref=e445]
+                    - generic [ref=e446]:
+                      - generic [ref=e463]: By TechTO, Nael El Shawwa, Rootly & Toronto Tech Week
+                      - generic [ref=e464]:
+                        - img [ref=e466]
+                        - generic [ref=e470]: Old Toronto
+                - generic [ref=e475]: Sold Out
+            - button "AI Build Lab @ Toronto Tech Week Cover Image for AI Build Lab @ Toronto Tech Week AI Build Lab @ Toronto Tech Week By Re-Defined & Toronto Tech Week Stan Toronto Sold Out" [ref=e477] [cursor=pointer]:
+              - link "AI Build Lab @ Toronto Tech Week" [ref=e478]:
+                - /url: /r7iwu9bh
+              - generic [ref=e479]:
+                - generic [ref=e480]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Cover Image for AI Build Lab @ Toronto Tech Week"
+                  - generic [ref=e481]:
+                    - heading "AI Build Lab @ Toronto Tech Week" [level=3] [ref=e485]
+                    - generic [ref=e486]:
+                      - generic [ref=e499]: By Re-Defined & Toronto Tech Week
+                      - generic [ref=e500]:
+                        - img [ref=e502]
+                        - generic [ref=e506]: Stan Toronto
+                - generic [ref=e511]: Sold Out
+          - generic [ref=e528]:
+            - button "Gear Up for Tech Week 2026 Cover Image for Gear Up for Tech Week 2026 Gear Up for Tech Week 2026 By Sentry, Harness & Toronto Tech Week Arc'teryx Queen Street Sold Out +140" [ref=e530] [cursor=pointer]:
+              - link "Gear Up for Tech Week 2026" [ref=e531]:
+                - /url: /gearup
+              - generic [ref=e532]:
+                - generic [ref=e533]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Cover Image for Gear Up for Tech Week 2026"
+                  - generic [ref=e534]:
+                    - heading "Gear Up for Tech Week 2026" [level=3] [ref=e538]
+                    - generic [ref=e539]:
+                      - generic [ref=e556]: By Sentry, Harness & Toronto Tech Week
+                      - generic [ref=e557]:
+                        - img [ref=e559]
+                        - generic [ref=e563]: Arc'teryx Queen Street
+                - generic [ref=e565]:
+                  - generic [ref=e568]: Sold Out
+                  - generic [ref=e590]: "+140"
+            - 'button "TiEQuest Summit 2026 Cover Image for TiEQuest Summit 2026 TiEQuest Summit 2026 By TechTO & Toronto Tech Week U of T: Schwartz Reisman Innovation Campus CA$56.50" [ref=e592] [cursor=pointer]':
+              - link "TiEQuest Summit 2026" [ref=e593]:
+                - /url: /tiequest-2026
+              - generic [ref=e594]:
+                - generic [ref=e595]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Cover Image for TiEQuest Summit 2026"
+                  - generic [ref=e596]:
+                    - heading "TiEQuest Summit 2026" [level=3] [ref=e600]
+                    - generic [ref=e601]:
+                      - generic [ref=e614]: By TechTO & Toronto Tech Week
+                      - generic [ref=e615]:
+                        - img [ref=e617]
+                        - generic [ref=e621]: "U of T: Schwartz Reisman Innovation Campus"
+                - generic [ref=e626]: CA$56.50
+            - button "IEEE Canada Blockchain Forum 2026 (4th edition) -- Registration on IEEE (not here) Cover Image for IEEE Canada Blockchain Forum 2026 (4th edition) -- Registration on IEEE (not here) IEEE Canada Blockchain Forum 2026 (4th edition) -- Registration on IEEE (not here) By Marc Lijour, Toronto Tech Week & Divyakanthi Pagolu Downtown Yonge Sold Out +21" [ref=e628] [cursor=pointer]:
+              - link "IEEE Canada Blockchain Forum 2026 (4th edition) -- Registration on IEEE (not here)" [ref=e629]:
+                - /url: /77gsy7qj
+              - generic [ref=e630]:
+                - generic [ref=e631]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Cover Image for IEEE Canada Blockchain Forum 2026 (4th edition) -- Registration on IEEE (not here)"
+                  - generic [ref=e632]:
+                    - heading "IEEE Canada Blockchain Forum 2026 (4th edition) -- Registration on IEEE (not here)" [level=3] [ref=e636]
+                    - generic [ref=e637]:
+                      - generic [ref=e654]: By Marc Lijour, Toronto Tech Week & Divyakanthi Pagolu
+                      - generic [ref=e655]:
+                        - img [ref=e657]
+                        - generic [ref=e661]: Downtown Yonge
+                - generic [ref=e663]:
+                  - generic [ref=e666]: Sold Out
+                  - generic [ref=e688]: "+21"
+            - 'button "From Idea to Clickable Prototype in Minutes: A Practical Miro AI Workshop Cover Image for From Idea to Clickable Prototype in Minutes: A Practical Miro AI Workshop From Idea to Clickable Prototype in Minutes: A Practical Miro AI Workshop By Toronto Tech Week, Miro Community Team, James Tyer & Graham Mackay Brookfield Place Sold Out +84" [ref=e690] [cursor=pointer]':
+              - 'link "From Idea to Clickable Prototype in Minutes: A Practical Miro AI Workshop" [ref=e691]':
+                - /url: /c66v5smo
+              - generic [ref=e692]:
+                - generic [ref=e693]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - 'img "Cover Image for From Idea to Clickable Prototype in Minutes: A Practical Miro AI Workshop"'
+                  - generic [ref=e694]:
+                    - 'heading "From Idea to Clickable Prototype in Minutes: A Practical Miro AI Workshop" [level=3] [ref=e698]'
+                    - generic [ref=e699]:
+                      - generic [ref=e716]: By Toronto Tech Week, Miro Community Team, James Tyer & Graham Mackay
+                      - generic [ref=e717]:
+                        - img [ref=e719]
+                        - generic [ref=e723]: Brookfield Place
+                - generic [ref=e725]:
+                  - generic [ref=e728]: Sold Out
+                  - generic [ref=e750]: "+84"
+            - 'button "The Reverse Pitch: European Markets - For Canadian scale ups ready to cross the Atlantic Cover Image for The Reverse Pitch: European Markets - For Canadian scale ups ready to cross the Atlantic The Reverse Pitch: European Markets - For Canadian scale ups ready to cross the Atlantic By Cia Prior, Ira & Toronto Tech Week Toronto Business Development Centre +139" [ref=e752] [cursor=pointer]':
+              - 'link "The Reverse Pitch: European Markets - For Canadian scale ups ready to cross the Atlantic" [ref=e753]':
+                - /url: /5do9yulw
+              - generic [ref=e754]:
+                - generic [ref=e755]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - 'img "Cover Image for The Reverse Pitch: European Markets - For Canadian scale ups ready to cross the Atlantic"'
+                  - generic [ref=e756]:
+                    - 'heading "The Reverse Pitch: European Markets - For Canadian scale ups ready to cross the Atlantic" [level=3] [ref=e760]'
+                    - generic [ref=e761]:
+                      - generic [ref=e778]: By Cia Prior, Ira & Toronto Tech Week
+                      - generic [ref=e779]:
+                        - img [ref=e781]
+                        - generic [ref=e785]: Toronto Business Development Centre
+                - generic [ref=e809]: "+139"
+            - button "Legal Tech Show & Tell Cover Image for Legal Tech Show & Tell Legal Tech Show & Tell By Lisa Feldstein & Toronto Tech Week Richmond Hill, ON Waitlist +15" [ref=e811] [cursor=pointer]:
+              - link "Legal Tech Show & Tell" [ref=e812]:
+                - /url: /5yab2j2v
+              - generic [ref=e813]:
+                - generic [ref=e814]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Cover Image for Legal Tech Show & Tell"
+                  - generic [ref=e815]:
+                    - heading "Legal Tech Show & Tell" [level=3] [ref=e819]
+                    - generic [ref=e820]:
+                      - generic [ref=e833]: By Lisa Feldstein & Toronto Tech Week
+                      - generic [ref=e834]:
+                        - img [ref=e836]
+                        - generic [ref=e840]: Richmond Hill, ON
+                - generic [ref=e842]:
+                  - generic [ref=e845]: Waitlist
+                  - generic [ref=e867]: "+15"
+            - button "CTRL+SHIFT+ART @Welcome TTW Cover Image for CTRL+SHIFT+ART @Welcome TTW CTRL+SHIFT+ART @Welcome TTW By JOIN Entertainment, Toronto Tech Week & Josh Maldonado 624 King St W CA$7.89" [ref=e869] [cursor=pointer]:
+              - link "CTRL+SHIFT+ART @Welcome TTW" [ref=e870]:
+                - /url: /x7p2tswv
+              - generic [ref=e871]:
+                - generic [ref=e872]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Cover Image for CTRL+SHIFT+ART @Welcome TTW"
+                  - generic [ref=e873]:
+                    - heading "CTRL+SHIFT+ART @Welcome TTW" [level=3] [ref=e877]
+                    - generic [ref=e878]:
+                      - generic [ref=e895]: By JOIN Entertainment, Toronto Tech Week & Josh Maldonado
+                      - generic [ref=e896]:
+                        - img [ref=e898]
+                        - generic [ref=e902]: 624 King St W
+                - generic [ref=e907]: CA$7.89
+            - button "Reimagining Education in the Age of AI Cover Image for Reimagining Education in the Age of AI Reimagining Education in the Age of AI By Land to Innovate & Toronto Tech Week 60 Scarsdale Rd Unit 100, North York, ON M3B 2R7 +378" [ref=e909] [cursor=pointer]:
+              - link "Reimagining Education in the Age of AI" [ref=e910]:
+                - /url: /6ssgo8vw
+              - generic [ref=e911]:
+                - generic [ref=e912]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Cover Image for Reimagining Education in the Age of AI"
+                  - generic [ref=e913]:
+                    - heading "Reimagining Education in the Age of AI" [level=3] [ref=e917]
+                    - generic [ref=e918]:
+                      - generic [ref=e931]: By Land to Innovate & Toronto Tech Week
+                      - generic [ref=e932]:
+                        - img [ref=e934]
+                        - generic [ref=e938]: 60 Scarsdale Rd Unit 100, North York, ON M3B 2R7
+                - generic [ref=e962]: "+378"
+            - button "Co-Work for Women Founders/Solopreneurs + Personal Brand Photos & Videos | Toronto Cover Image for Co-Work for Women Founders/Solopreneurs + Personal Brand Photos & Videos | Toronto Co-Work for Women Founders/Solopreneurs + Personal Brand Photos & Videos | Toronto By Elena DK & Toronto Tech Week MaRS Waterfront Sold Out" [ref=e964] [cursor=pointer]:
+              - link "Co-Work for Women Founders/Solopreneurs + Personal Brand Photos & Videos | Toronto" [ref=e965]:
+                - /url: /rtmy8cgv
+              - generic [ref=e966]:
+                - generic [ref=e967]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Cover Image for Co-Work for Women Founders/Solopreneurs + Personal Brand Photos & Videos | Toronto"
+                  - generic [ref=e968]:
+                    - heading "Co-Work for Women Founders/Solopreneurs + Personal Brand Photos & Videos | Toronto" [level=3] [ref=e972]
+                    - generic [ref=e973]:
+                      - generic [ref=e986]: By Elena DK & Toronto Tech Week
+                      - generic [ref=e987]:
+                        - img [ref=e989]
+                        - generic [ref=e993]: MaRS Waterfront
+                - generic [ref=e998]: Sold Out
+            - button "How to Get the Most Out of Business and Tech Events Cover Image for How to Get the Most Out of Business and Tech Events How to Get the Most Out of Business and Tech Events By Maxine Selye, Jazib & Toronto Tech Week 700 University Ave Near Capacity +411" [ref=e1000] [cursor=pointer]:
+              - link "How to Get the Most Out of Business and Tech Events" [ref=e1001]:
+                - /url: /k61u3b20
+              - generic [ref=e1002]:
+                - generic [ref=e1003]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Cover Image for How to Get the Most Out of Business and Tech Events"
+                  - generic [ref=e1004]:
+                    - heading "How to Get the Most Out of Business and Tech Events" [level=3] [ref=e1008]
+                    - generic [ref=e1009]:
+                      - generic [ref=e1026]: By Maxine Selye, Jazib & Toronto Tech Week
+                      - generic [ref=e1027]:
+                        - img [ref=e1029]
+                        - generic [ref=e1033]: 700 University Ave
+                - generic [ref=e1035]:
+                  - generic [ref=e1038]: Near Capacity
+                  - generic [ref=e1060]: "+411"
+            - 'button "BetaKit Most Ambitious: Town Hall Cover Image for BetaKit Most Ambitious: Town Hall BetaKit Most Ambitious: Town Hall By Toronto Tech Week TIFF Lightbox Sold Out" [ref=e1062] [cursor=pointer]':
+              - 'link "BetaKit Most Ambitious: Town Hall" [ref=e1063]':
+                - /url: /betakit-mostambitious
+              - generic [ref=e1064]:
+                - generic [ref=e1065]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - 'img "Cover Image for BetaKit Most Ambitious: Town Hall"'
+                  - generic [ref=e1066]:
+                    - 'heading "BetaKit Most Ambitious: Town Hall" [level=3] [ref=e1070]'
+                    - generic [ref=e1071]:
+                      - generic [ref=e1080]: By Toronto Tech Week
+                      - generic [ref=e1081]:
+                        - img [ref=e1083]
+                        - generic [ref=e1087]: TIFF Lightbox
+                - generic [ref=e1092]: Sold Out
+            - 'button "From Idea to Clickable Prototype in Minutes: A Practical Miro AI Workshop Cover Image for From Idea to Clickable Prototype in Minutes: A Practical Miro AI Workshop From Idea to Clickable Prototype in Minutes: A Practical Miro AI Workshop By Thomas Jones, Toronto Tech Week, James Tyer, Graham Mackay & 1 other Brookfield Place Near Capacity +72" [ref=e1094] [cursor=pointer]':
+              - 'link "From Idea to Clickable Prototype in Minutes: A Practical Miro AI Workshop" [ref=e1095]':
+                - /url: /0412yjqr
+              - generic [ref=e1096]:
+                - generic [ref=e1097]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - 'img "Cover Image for From Idea to Clickable Prototype in Minutes: A Practical Miro AI Workshop"'
+                  - generic [ref=e1098]:
+                    - 'heading "From Idea to Clickable Prototype in Minutes: A Practical Miro AI Workshop" [level=3] [ref=e1102]'
+                    - generic [ref=e1103]:
+                      - generic [ref=e1120]: By Thomas Jones, Toronto Tech Week, James Tyer, Graham Mackay & 1 other
+                      - generic [ref=e1121]:
+                        - img [ref=e1123]
+                        - generic [ref=e1127]: Brookfield Place
+                - generic [ref=e1129]:
+                  - generic [ref=e1132]: Near Capacity
+                  - generic [ref=e1154]: "+72"
+            - button "Toronto Tech Week VIP Social with Wealthsimple, Clio, Microsoft & League of Innovators Cover Image for Toronto Tech Week VIP Social with Wealthsimple, Clio, Microsoft & League of Innovators Toronto Tech Week VIP Social with Wealthsimple, Clio, Microsoft & League of Innovators By Joel Hansen, Rob Ironside, Toronto Tech Week, Paula Gamble & 1 other South Core +274" [ref=e1156] [cursor=pointer]:
+              - link "Toronto Tech Week VIP Social with Wealthsimple, Clio, Microsoft & League of Innovators" [ref=e1157]:
+                - /url: /4blca6wi
+              - generic [ref=e1158]:
+                - generic [ref=e1159]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Cover Image for Toronto Tech Week VIP Social with Wealthsimple, Clio, Microsoft & League of Innovators"
+                  - generic [ref=e1160]:
+                    - heading "Toronto Tech Week VIP Social with Wealthsimple, Clio, Microsoft & League of Innovators" [level=3] [ref=e1164]
+                    - generic [ref=e1165]:
+                      - generic [ref=e1182]: By Joel Hansen, Rob Ironside, Toronto Tech Week, Paula Gamble & 1 other
+                      - generic [ref=e1183]:
+                        - img [ref=e1185]
+                        - generic [ref=e1189]: South Core
+                - generic [ref=e1213]: "+274"
+            - button "StartUp Summit w/Boardy, Stan, Chexy, MaRS IAF, Polarity, Northside VC & more. Cover Image for StartUp Summit w/Boardy, Stan, Chexy, MaRS IAF, Polarity, Northside VC & more. StartUp Summit w/Boardy, Stan, Chexy, MaRS IAF, Polarity, Northside VC & more. By Davies Umoh, GitCloud & Toronto Tech Week The Annex" [ref=e1215] [cursor=pointer]:
+              - link "StartUp Summit w/Boardy, Stan, Chexy, MaRS IAF, Polarity, Northside VC & more." [ref=e1216]:
+                - /url: /98l9ju73
+              - generic [ref=e1218]:
+                - generic:
+                  - generic:
+                    - generic:
+                      - img "Cover Image for StartUp Summit w/Boardy, Stan, Chexy, MaRS IAF, Polarity, Northside VC & more."
+                - generic [ref=e1219]:
+                  - heading "StartUp Summit w/Boardy, Stan, Chexy, MaRS IAF, Polarity, Northside VC & more." [level=3] [ref=e1223]
+                  - generic [ref=e1224]:
+                    - generic [ref=e1241]: By Davies Umoh, GitCloud & Toronto Tech Week
+                    - generic [ref=e1242]:
+                      - img [ref=e1244]
+                      - generic [ref=e1248]: The Annex
+            - button "JOIN 24-Hour Creator Challenge - Are You Ready? Cover Image for JOIN 24-Hour Creator Challenge - Are You Ready? JOIN 24-Hour Creator Challenge - Are You Ready? By JOIN Entertainment & Toronto Tech Week 624 King St W +135" [ref=e1250] [cursor=pointer]:
+              - link "JOIN 24-Hour Creator Challenge - Are You Ready?" [ref=e1251]:
+                - /url: /0a5czvfw
+              - generic [ref=e1252]:
+                - generic [ref=e1253]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Cover Image for JOIN 24-Hour Creator Challenge - Are You Ready?"
+                  - generic [ref=e1254]:
+                    - heading "JOIN 24-Hour Creator Challenge - Are You Ready?" [level=3] [ref=e1258]
+                    - generic [ref=e1259]:
+                      - generic [ref=e1272]: By JOIN Entertainment & Toronto Tech Week
+                      - generic [ref=e1273]:
+                        - img [ref=e1275]
+                        - generic [ref=e1279]: 624 King St W
+                - generic [ref=e1303]: "+135"
+            - button "Why General AI Breaks in Real Business Workflows Cover Image for Why General AI Breaks in Real Business Workflows Why General AI Breaks in Real Business Workflows By DealerAI & Toronto Tech Week MaRS Discovery District Sold Out" [ref=e1305] [cursor=pointer]:
+              - link "Why General AI Breaks in Real Business Workflows" [ref=e1306]:
+                - /url: /ddtu0azk
+              - generic [ref=e1307]:
+                - generic [ref=e1308]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Cover Image for Why General AI Breaks in Real Business Workflows"
+                  - generic [ref=e1309]:
+                    - heading "Why General AI Breaks in Real Business Workflows" [level=3] [ref=e1313]
+                    - generic [ref=e1314]:
+                      - generic [ref=e1327]: By DealerAI & Toronto Tech Week
+                      - generic [ref=e1328]:
+                        - img [ref=e1330]
+                        - generic [ref=e1334]: MaRS Discovery District
+                - generic [ref=e1339]: Sold Out
+            - button "PITCHTANK Toronto Tech Week Cover Image for PITCHTANK Toronto Tech Week PITCHTANK Toronto Tech Week By Daesol Jung, Neilda Pacquing Gagné, Ash Martis, Nectarios Economakis & 4 others OneEleven CA$10 +120" [ref=e1341] [cursor=pointer]:
+              - link "PITCHTANK Toronto Tech Week" [ref=e1342]:
+                - /url: /fu4zjeat
+              - generic [ref=e1343]:
+                - generic [ref=e1344]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Cover Image for PITCHTANK Toronto Tech Week"
+                  - generic [ref=e1345]:
+                    - heading "PITCHTANK Toronto Tech Week" [level=3] [ref=e1349]
+                    - generic [ref=e1350]:
+                      - generic [ref=e1367]: By Daesol Jung, Neilda Pacquing Gagné, Ash Martis, Nectarios Economakis & 4 others
+                      - generic [ref=e1368]:
+                        - img [ref=e1370]
+                        - generic [ref=e1374]: OneEleven
+                - generic [ref=e1376]:
+                  - generic [ref=e1379]: CA$10
+                  - generic [ref=e1401]: "+120"
+            - button "Moving is simple, but moving your wealth isn't Cover Image for Moving is simple, but moving your wealth isn't Moving is simple, but moving your wealth isn't By Anant Vijay & Toronto Tech Week South Core +48" [ref=e1403] [cursor=pointer]:
+              - link "Moving is simple, but moving your wealth isn't" [ref=e1404]:
+                - /url: /4r4f5bfm
+              - generic [ref=e1405]:
+                - generic [ref=e1406]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Cover Image for Moving is simple, but moving your wealth isn't"
+                  - generic [ref=e1407]:
+                    - heading "Moving is simple, but moving your wealth isn't" [level=3] [ref=e1411]
+                    - generic [ref=e1412]:
+                      - generic [ref=e1425]: By Anant Vijay & Toronto Tech Week
+                      - generic [ref=e1426]:
+                        - img [ref=e1428]
+                        - generic [ref=e1432]: South Core
+                - generic [ref=e1456]: "+48"
+          - generic [ref=e1469]:
+            - heading [level=3] [ref=e1478]
+            - heading [level=3] [ref=e1499]
+          - generic [ref=e1524]:
+            - heading [level=3] [ref=e1533]
+            - heading [level=3] [ref=e1554]
+          - generic [ref=e1579]:
+            - heading [level=3] [ref=e1588]
+            - heading [level=3] [ref=e1609]
